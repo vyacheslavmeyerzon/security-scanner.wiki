@@ -4,15 +4,15 @@ Welcome to the Git Security Scanner documentation!
 
 ## Table of Contents
 
-- [[Installation](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#installation)](#installation)
-- [[Getting Started](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#getting-started)](#getting-started)
-- [[Configuration](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#configuration)](#configuration)
-- [[Usage Examples](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#usage-examples)](#usage-examples)
-- [[API Reference](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#api-reference)](#api-reference)
-- [[CI/CD Integration](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#cicd-integration)](#cicd-integration)
-- [[Custom Patterns](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#custom-patterns)](#custom-patterns)
-- [[Troubleshooting](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#troubleshooting)](#troubleshooting)
-- [[FAQ](https://claude.ai/chat/58e2f453-1839-4cb2-b60a-008b9bf0073b#faq)](#faq)
+- [Installation](#installation)
+- [Getting Started](#getting-started)
+- [Configuration](#configuration)
+- [Usage Examples](#usage-examples)
+- [API Reference](#api-reference)
+- [CI/CD Integration](#cicd-integration)
+- [Custom Patterns](#custom-patterns)
+- [Troubleshooting](#troubleshooting)
+- [FAQ](#faq)
 
 ---
 
@@ -989,16 +989,16 @@ A: Check:
 
 **Q: Can I contribute new patterns?**
 
-A: Yes! See our [[Contributing Guide](https://github.com/vyacheslavmeyerzon/security-scanner/blob/main/CONTRIBUTING.md)](https://github.com/vyacheslavmeyerzon/security-scanner/blob/main/CONTRIBUTING.md) for details on adding patterns.
+A: Yes! See our [Contributing Guide](https://github.com/vyacheslavmeyerzon/security-scanner/blob/main/CONTRIBUTING.md) for details on adding patterns.
 
 ---
 
 ## Support
 
-- **Issues**: [[GitHub Issues](https://github.com/vyacheslavmeyerzon/security-scanner/issues)](https://github.com/vyacheslavmeyerzon/security-scanner/issues)
-- **Discussions**: [[GitHub Discussions](https://github.com/vyacheslavmeyerzon/security-scanner/discussions)](https://github.com/vyacheslavmeyerzon/security-scanner/discussions)
+- **Issues**: [GitHub Issues](https://github.com/vyacheslavmeyerzon/security-scanner/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/vyacheslavmeyerzon/security-scanner/discussions)
 - **Email**: vyacheslav.meyerzon@gmail.com
 
 ## License
 
-MIT License - see [[LICENSE](https://github.com/vyacheslavmeyerzon/security-scanner/blob/main/LICENSE)](https://github.com/vyacheslavmeyerzon/security-scanner/blob/main/LICENSE) for details.
+MIT License - see [LICENSE](https://github.com/vyacheslavmeyerzon/security-scanner/blob/main/LICENSE) for details.
