@@ -995,8 +995,8 @@ A: Yes! See our [Contributing Guide](https://github.com/vyacheslavmeyerzon/secur
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/vyacheslavmeyerzon/security-scanner/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/vyacheslavmeyerzon/security-scanner/discussions)
+- **Issues and bug report**: [GitHub Issues](https://github.com/vyacheslavmeyerzon/security-scanner/blob/main/.github/ISSUE_TEMPLATE/bug_report.md)
+- **Feature requests**: [GitHub Discussions](https://github.com/vyacheslavmeyerzon/security-scanner/blob/main/.github/ISSUE_TEMPLATE/feature_request.md)
 - **Email**: vyacheslav.meyerzon@gmail.com
 
 ## License
